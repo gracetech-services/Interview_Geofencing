@@ -8,8 +8,8 @@
     "eject": "expo eject"
   },
   "dependencies": {
-    "axios": "^0.21.1",
-    "expo": "~36.0.0",
+    "axios": "^1.15.2",
+    "expo": "~55.0.19",
     "react": "~16.9.0",
     "react-dom": "~16.9.0",
     "react-native": "https://github.com/expo/react-native/archive/sdk-36.0.0.tar.gz",
